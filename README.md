@@ -11,10 +11,10 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 152 | 14 |
+| [Software Engineering](#software-engineering) | 152 | 12 |
 | [Data & Analytics](#data--analytics) | 73 | 21 |
 | [AI & Machine Learning](#ai--machine-learning) | 33 | 0 |
-| [IT & Infrastructure](#it--infrastructure) | 39 | 13 |
+| [IT & Infrastructure](#it--infrastructure) | 39 | 11 |
 | [Cybersecurity](#cybersecurity) | 7 | 2 |
 | [Product & Project Management](#product--project-management) | 90 | 11 |
 | [Design](#design) | 16 | 0 |
