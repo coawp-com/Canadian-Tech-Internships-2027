@@ -11,12 +11,12 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 145 | 16 |
-| [Data & Analytics](#data--analytics) | 78 | 29 |
+| [Software Engineering](#software-engineering) | 145 | 13 |
+| [Data & Analytics](#data--analytics) | 78 | 27 |
 | [AI & Machine Learning](#ai--machine-learning) | 32 | 1 |
-| [IT & Infrastructure](#it--infrastructure) | 35 | 11 |
+| [IT & Infrastructure](#it--infrastructure) | 35 | 6 |
 | [Cybersecurity](#cybersecurity) | 7 | 2 |
-| [Product & Project Management](#product--project-management) | 95 | 16 |
+| [Product & Project Management](#product--project-management) | 95 | 15 |
 | [Design](#design) | 16 | 1 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
