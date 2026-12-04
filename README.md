@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**403 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**402 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -11,7 +11,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 130 | 15 |
+| [Software Engineering](#software-engineering) | 129 | 14 |
 | [Data & Analytics](#data--analytics) | 84 | 23 |
 | [AI & Machine Learning](#ai--machine-learning) | 34 | 8 |
 | [IT & Infrastructure](#it--infrastructure) | 38 | 7 |
@@ -23,12 +23,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>130 open roles</sub>
+<sub>129 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Scotiabank** | Trade Floor Technology Consultant, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/192fe287-51a9-4171-84d2-95a3ffe22e50?from=github-tech) |
-| **WSP** | Web Developer, Intern | Vancouver, BC | Winter 2027<br><sub>8 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/ca888820-ce1c-45cd-a9f7-94d187dfe1bf?from=github-tech) |
 | **BlackBerry** | Open Source Software Developer, Co-op | Ottawa, ON | 12 months | Dec 1 | [Apply ↗](https://coawp.com/go/ca388ca2-604c-4ace-b8d6-b394f74d06b8?from=github-tech) |
 | **ecobee** | Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 1 | [Apply ↗](https://coawp.com/go/512b98ee-af3b-4463-91c0-3edd1c31aa07?from=github-tech) |
 | **NVIDIA** | Software Engineering – AI Inference Systems, Intern | Toronto, ON<br>Canada | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/b01c7286-c14a-4ab3-a9b1-427aefed186a?from=github-tech) |
