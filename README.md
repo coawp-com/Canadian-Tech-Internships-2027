@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**308 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**306 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -11,10 +11,10 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 97 | 4 |
+| [Software Engineering](#software-engineering) | 96 | 3 |
 | [Data & Analytics](#data--analytics) | 60 | 13 |
 | [AI & Machine Learning](#ai--machine-learning) | 29 | 6 |
-| [IT & Infrastructure](#it--infrastructure) | 31 | 6 |
+| [IT & Infrastructure](#it--infrastructure) | 30 | 5 |
 | [Cybersecurity](#cybersecurity) | 5 | 1 |
 | [Product & Project Management](#product--project-management) | 65 | 5 |
 | [Design](#design) | 21 | 10 |
@@ -23,13 +23,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>97 open roles</sub>
+<sub>96 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Hammond Power Solutions** | Software Developer – SharePoint & Automation, Co-op | Guelph, ON | Winter 2027<br><sub>8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/b7ddb04b-3c29-4da9-aefe-20b91ed8eccb?from=github-tech) |
 | ↳ | Simulation Platform Developer, Co-op | Guelph, ON | Winter 2027<br><sub>8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/83c89e45-26c0-4a4e-9e8c-9b46e55ddb2e?from=github-tech) |
-| **Scotiabank** | Trade Floor Technology Consultant, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/192fe287-51a9-4171-84d2-95a3ffe22e50?from=github-tech) |
 | **SOTI** | Software Developer – Full-Stack Development, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/b61e8c4f-ca96-4ca9-96d0-b94535430062?from=github-tech) |
 | **Qualcomm** | Embedded Software Engineering, Intern | Markham, ON | Summer 2027<br><sub>16 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/6d3d0a45-ca1b-4fac-9074-7d688f306026?from=github-tech) |
 | **CN** | Onboard and Network Developer, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/87fb2700-caec-477f-9e79-80e10a410064?from=github-tech) |
@@ -236,13 +235,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## IT & Infrastructure
 
-<sub>31 open roles</sub>
+<sub>30 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Hammond Power Solutions** | IT Helpdesk Technician, Co-op | Guelph, ON | Winter 2027<br><sub>8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/2d7af1e1-66cf-4f21-8912-428e36493ba7?from=github-tech) |
 | **PCL Construction** | Information Technology, Intern | Winnipeg, MB | Winter 2027<br><sub>4, 8 or 12 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/34669683-2a90-4c53-a317-8754e4bf2a07?from=github-tech) |
-| **Scotiabank** | Trade Floor Technology Consultant, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/c0199bed-41ca-48eb-a4a1-d60fc0bb8925?from=github-tech) |
 | **Canadian Blood Services** | Support Analyst, Intern | Ottawa, ON | 15 months | Dec 2 | [Apply ↗](https://coawp.com/go/dcfbcaeb-cc0a-4a56-8954-0014c8f443c5?from=github-tech) |
 | **Ontario Energy Board** | Information Technology, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a1de170f-0948-4721-85cb-08dac11f6696?from=github-tech) |
 | **Norfolk County** | Information Technology, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/0943c393-35a9-4a73-a3e0-f3d7cba4b651?from=github-tech) |
