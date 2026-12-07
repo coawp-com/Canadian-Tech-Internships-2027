@@ -122,10 +122,10 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | ↳ | Associate Analyst, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/c5a08e23-4df1-468e-9fe9-e016ee74a6c7?from=github-tech) |
 | **Aecon** | Assistant Coordinator – Reporting, Co-op | Hamilton, ON | Winter 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/7d344522-f736-4afb-8b35-e4f812567797?from=github-tech) |
 | **Definity** | Technology Business Administration, Co-op | Waterloo, ON<br>Toronto, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/940d20e3-3b7d-4fbc-9f47-ef91edf82368?from=github-tech) |
+| **BMW Group (BMW Canada)** | Programs & Market Insight, Intern | Richmond Hill, ON | — | Nov 30 | [Apply ↗](https://coawp.com/go/97028391-a58b-4fef-893b-4636d1bccdd3?from=github-tech) |
 | **Norfolk County** | GIS, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/7237504d-b4e6-4bd3-a438-c4334a753ed2?from=github-tech) |
 | **Canadian Natural Resources** | Data Analytics, Intern | Calgary, AB | 12 months | Nov 30 | [Apply ↗](https://coawp.com/go/bccecf53-4567-4931-8ef1-fd6dd96b8b9a?from=github-tech) |
 | **City of London** | Purchasing & Supply Services, Intern | London, ON | Winter 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/50d52355-fa88-45ef-b35f-841378113f8d?from=github-tech) |
-| **BMW Group (BMW Canada)** | Programs & Market Insight, Intern | Richmond Hill, ON | — | Nov 26 | [Apply ↗](https://coawp.com/go/97028391-a58b-4fef-893b-4636d1bccdd3?from=github-tech) |
 | **CN** | Car Productivity – Network Operations, Intern | Edmonton, AB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/f97ef03a-2296-4a00-865d-4f558a8fb32b?from=github-tech) |
 | ↳ | Energy Management – Network Operations, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/93c45b26-abe6-40e4-98d5-520d0c85da89?from=github-tech) |
 | ↳ | Environmental Data Analytics and Dashboards, Intern | Vaughan, ON | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/8ded2f44-c1a5-4906-821d-6b95ec201285?from=github-tech) |
