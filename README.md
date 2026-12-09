@@ -2,9 +2,9 @@
 
 # Canadian Tech Internships 2027
 
-**232 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**241 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Toronto, Dorval, Vancouver, Calgary and Montréal. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
+Top cities: Toronto, Dorval, Calgary, Vancouver and Montréal. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -14,11 +14,11 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 64 | 2 |
-| [Data & Analytics](#data--analytics) | 50 | 5 |
+| [Data & Analytics](#data--analytics) | 51 | 6 |
 | [AI & Machine Learning](#ai--machine-learning) | 25 | 1 |
-| [IT & Infrastructure](#it--infrastructure) | 24 | 2 |
-| [Cybersecurity](#cybersecurity) | 5 | 1 |
-| [Product & Project Management](#product--project-management) | 48 | 3 |
+| [IT & Infrastructure](#it--infrastructure) | 25 | 4 |
+| [Cybersecurity](#cybersecurity) | 9 | 5 |
+| [Product & Project Management](#product--project-management) | 51 | 6 |
 | [Design](#design) | 16 | 1 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
@@ -98,10 +98,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>50 open roles</sub>
+<sub>51 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **KPMG** | Forensic, Intern | Montréal, QC | Summer, Fall 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/6035f2a4-c315-4f01-8df7-3c0854f3ad24?from=github-tech) |
 | **PCL Construction** | Business Development, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/56b79809-bf4a-4e2a-b349-a84e4a0ca637?from=github-tech) |
 | **Hammond Power Solutions** | HRIS & Data Analytics, Co-op | Guelph, ON | Winter 2027<br><sub>4 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/b87f9ab4-7c6f-4ea3-8b00-8602fdc31124?from=github-tech) |
 | **Nutrien** | Data Analyst, Intern | Saskatchewan | — | Dec 3 | [Apply ↗](https://coawp.com/go/e890de9a-f217-4d34-b386-bb22533b58b4?from=github-tech) |
@@ -191,10 +192,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## IT & Infrastructure
 
-<sub>24 open roles</sub>
+<sub>25 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Atlantic Packaging** | IT, Co-op | Hamilton, ON | Winter 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/7f6f122b-2ab4-43cf-9d59-63867aedd493?from=github-tech) |
+| **Kepler Communications** | IT, Intern | Toronto, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/cde40f12-e86f-40c6-a5b9-fcfcba19ed3a?from=github-tech) |
 | **Hammond Power Solutions** | IT Helpdesk Technician, Co-op | Guelph, ON | Winter 2027<br><sub>8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/2d7af1e1-66cf-4f21-8912-428e36493ba7?from=github-tech) |
 | **PCL Construction** | Information Technology, Intern | Winnipeg, MB | Winter 2027<br><sub>4, 8 or 12 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/34669683-2a90-4c53-a317-8754e4bf2a07?from=github-tech) |
 | **Canadian Blood Services** | Support Analyst, Intern | Ottawa, ON | 15 months | Dec 2 | [Apply ↗](https://coawp.com/go/dcfbcaeb-cc0a-4a56-8954-0014c8f443c5?from=github-tech) |
@@ -204,7 +207,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **PBS Systems** | Accounting Support Analyst, Intern | Calgary, AB | 6 months | Nov 25 | [Apply ↗](https://coawp.com/go/6513779f-8c25-4c2d-be86-0f3332905482?from=github-tech) |
 | **FortisBC** | Information Systems, Co-op | Kelowna, BC | Winter 2027<br><sub>8 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/9d05ff82-0ef5-4c40-aeea-91363302da87?from=github-tech) |
 | **Gerdau** | IT, Intern | Whitby, ON | 16 months | Nov 24 | [Apply ↗](https://coawp.com/go/3fdc61de-a0d9-4785-ad00-f9da48cd909a?from=github-tech) |
-| **Emera** | Technology, Co-op | Halifax, NS | Winter 2027<br><sub>4 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/ff581903-0a63-4e63-b991-fd4756a6ed21?from=github-tech) |
 | **Vidéotron** | IT, Intern | Québec, QC | — | Nov 24 | [Apply ↗](https://coawp.com/go/f92af9eb-658e-4150-a90d-1488c607ffd1?from=github-tech) |
 | ↳ | IT, Intern | Montréal, QC<br><sub>Remote</sub> | — | Nov 24 | [Apply ↗](https://coawp.com/go/9614ae6b-ebb2-427f-8257-bdd6d6db8635?from=github-tech) |
 | **AutoTrader.ca** | Student, Co-op | Toronto, ON | 6 months | Nov 12 | [Apply ↗](https://coawp.com/go/8e8eab11-5f8c-484c-93ea-b966f9770cf0?from=github-tech) |
@@ -224,10 +226,14 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Cybersecurity
 
-<sub>5 open roles</sub>
+<sub>9 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Ontario Energy Board** | Cybersecurity & Digital Enablement, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/d0663600-10e2-48fd-9cf3-312643cc5800?from=github-tech) |
+| **KPMG** | Cyber Security, Intern<br><sub>Requires French</sub> | Montréal, QC<br>Brossard, QC<br><sub>+3 more</sub> | Summer, Fall 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/7f7f9797-b980-4015-9d8c-b48fb7a85649?from=github-tech) |
+| ↳ | Risk Services – Cyber Security, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer, Fall 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/2a8a20fd-cf0f-4851-a9f7-b0e6aed16432?from=github-tech) |
+| **QuadReal** | Cyber Security, Co-op | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/ca54bcf1-869a-46f7-82dd-e78a41e478d9?from=github-tech) |
 | **Hammond Power Solutions** | Cybersecurity, Network & AI, Co-op | Guelph, ON | Winter 2027<br><sub>8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/db5364c6-b21f-47db-900d-5d0b9cb6e0ef?from=github-tech) |
 | **CN** | Identity and Access Management – Integration, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/92f46cd8-7cee-422a-a36d-9fde46e0b43f?from=github-tech) |
 | **PCL Construction** | Cybersecurity, Intern | Edmonton, AB | Winter 2027<br><sub>8 or 12 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/549c5ea9-e9e3-4b9d-91cf-fcfa0e9888c4?from=github-tech) |
@@ -238,10 +244,13 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Product & Project Management
 
-<sub>48 open roles</sub>
+<sub>51 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **De Havilland Aircraft of Canada** | Project Engineering, Intern | Mississauga, ON | Winter 2027<br><sub>12 or 16 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/59da93b5-a8cd-4c52-8612-dbc2b2f09f5e?from=github-tech) |
+| **Apotex** | Project Coordinator – TT & PLCM GEM, Student | Toronto, ON | 12 months | Dec 7 | [Apply ↗](https://coawp.com/go/2dfcdf25-f8fe-4923-b08f-979e4ad00c6d?from=github-tech) |
+| **AltaLink** | Capital Project Delivery, Co-op | Calgary, AB | Fall 2027<br><sub>12 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/b990a8b1-0139-4ebf-8736-951891c64512?from=github-tech) |
 | **PCL Construction** | Scheduling, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/4d716964-004c-4ae6-be37-bf2eae93bcfd?from=github-tech) |
 | **Hammond Power Solutions** | Project Analyst, Co-op | Guelph, ON | Winter 2027<br><sub>8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/dc2ec111-0922-42a6-8788-b7b02cd02684?from=github-tech) |
 | **Ontario Energy Board** | BOOST, Co-op | Toronto, ON | 8 months | Dec 3 | [Apply ↗](https://coawp.com/go/5bb74916-e121-492e-b881-99105d26fe33?from=github-tech) |
