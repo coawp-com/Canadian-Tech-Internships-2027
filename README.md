@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**241 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**240 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Dorval, Vancouver, Calgary and Montréal. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Software Engineering](#software-engineering) | 68 | 2 |
 | [Data & Analytics](#data--analytics) | 51 | 8 |
 | [AI & Machine Learning](#ai--machine-learning) | 26 | 3 |
-| [IT & Infrastructure](#it--infrastructure) | 25 | 3 |
+| [IT & Infrastructure](#it--infrastructure) | 24 | 3 |
 | [Cybersecurity](#cybersecurity) | 5 | 1 |
 | [Product & Project Management](#product--project-management) | 50 | 3 |
 | [Design](#design) | 16 | 3 |
@@ -197,7 +197,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## IT & Infrastructure
 
-<sub>25 open roles</sub>
+<sub>24 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -207,7 +207,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Ontario Energy Board** | Information Technology, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a1de170f-0948-4721-85cb-08dac11f6696?from=github-tech) |
 | **Norfolk County** | Information Technology, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/0943c393-35a9-4a73-a3e0-f3d7cba4b651?from=github-tech) |
 | **Multimatic** | IT, Co-op | Newmarket, ON | Winter 2027<br><sub>6 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/126d5728-cce7-4a78-8ef7-d2ac26990b95?from=github-tech) |
-| **Town of Caledon** | Help Desk, Intern | Caledon, ON | Winter 2027 | Nov 26 | [Apply ↗](https://coawp.com/go/de5a9a9b-8b70-4bb8-a737-f1b53ee89046?from=github-tech) |
 | **PBS Systems** | Accounting Support Analyst, Intern | Calgary, AB | 6 months | Nov 25 | [Apply ↗](https://coawp.com/go/6513779f-8c25-4c2d-be86-0f3332905482?from=github-tech) |
 | **FortisBC** | Information Systems, Co-op | Kelowna, BC | Winter 2027<br><sub>8 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/9d05ff82-0ef5-4c40-aeea-91363302da87?from=github-tech) |
 | **Gerdau** | IT, Intern | Whitby, ON | 16 months | Nov 24 | [Apply ↗](https://coawp.com/go/3fdc61de-a0d9-4785-ad00-f9da48cd909a?from=github-tech) |
