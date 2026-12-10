@@ -14,12 +14,12 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 63 | 5 |
-| [Data & Analytics](#data--analytics) | 51 | 7 |
+| [Data & Analytics](#data--analytics) | 51 | 4 |
 | [AI & Machine Learning](#ai--machine-learning) | 25 | 1 |
-| [IT & Infrastructure](#it--infrastructure) | 25 | 4 |
+| [IT & Infrastructure](#it--infrastructure) | 25 | 3 |
 | [Cybersecurity](#cybersecurity) | 10 | 6 |
-| [Product & Project Management](#product--project-management) | 51 | 6 |
-| [Design](#design) | 16 | 1 |
+| [Product & Project Management](#product--project-management) | 51 | 5 |
+| [Design](#design) | 16 | 0 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
 
