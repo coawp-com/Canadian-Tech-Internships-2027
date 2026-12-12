@@ -13,8 +13,8 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 59 | 6 |
-| [Data & Analytics](#data--analytics) | 53 | 7 |
+| [Software Engineering](#software-engineering) | 60 | 6 |
+| [Data & Analytics](#data--analytics) | 52 | 7 |
 | [AI & Machine Learning](#ai--machine-learning) | 25 | 0 |
 | [IT & Infrastructure](#it--infrastructure) | 22 | 3 |
 | [Cybersecurity](#cybersecurity) | 7 | 4 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>59 open roles</sub>
+<sub>60 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -74,6 +74,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **EQ Bank** | Software Engineer, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/9df6fd2f-2d86-44a4-b6e8-abfc5b0b8e02?from=github-tech) |
 | **Tenstorrent** | AI Software, Intern | Toronto, ON | — | Oct 8 | [Apply ↗](https://coawp.com/go/fc62d209-3846-45fd-bc3d-96095c9333f1?from=github-tech) |
 | ↳ | AI Software – Cloud, Infrastructure & Data Centre, Intern | Toronto, ON | — | Oct 6 | [Apply ↗](https://coawp.com/go/667c3388-ade9-4cd8-8094-c117e62f1950?from=github-tech) |
+| **Marvell** | Firmware Engineer, Intern | Ottawa, ON | Winter 2027 | Oct 1 | [Apply ↗](https://coawp.com/go/0657a087-26d2-4407-99dc-fb23323aa8d4?from=github-tech) |
 | **Pinterest** | Software Engineering, Intern | Toronto, ON | — | Oct 1 | [Apply ↗](https://coawp.com/go/43bd112a-e33b-4d66-9c1c-71ba74eee316?from=github-tech) |
 | **Qualcomm** | Firmware Development, Intern | Markham, ON | Summer 2027<br><sub>16 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/b8c76d99-aa79-4399-a1f1-dd60d4e16cec?from=github-tech) |
 | **Astera Labs** | Firmware Engineer, Intern | Ottawa, ON | — | Sep 22 | [Apply ↗](https://coawp.com/go/2bb82ef6-0b2c-415e-913a-29c3e8b8a6a5?from=github-tech) |
@@ -93,7 +94,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>53 open roles</sub>
+<sub>52 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -123,7 +124,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | ↳ | Environmental Data Analytics and Dashboards, Intern | Vaughan, ON | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/8ded2f44-c1a5-4906-821d-6b95ec201285?from=github-tech) |
 | ↳ | Environmental Data Analytics and Dashboards, Intern | Vaughan, ON | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/193b6aad-d64b-44d2-ad20-7d19835f5e12?from=github-tech) |
 | ↳ | Liability Data Management, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/70f4c36b-12b1-41b1-a98c-3c34b8dce85f?from=github-tech) |
-| ↳ | Market Analyst – Bulk, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/c7be37fb-15aa-48cd-9778-db0bb8bd8afb?from=github-tech) |
 | ↳ | Market Analyst – Bulk, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/e16c29b5-1745-4b4d-b32b-3c0c754956e8?from=github-tech) |
 | ↳ | Wagon Productivity – Network Operations, Intern | Edmonton, AB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/6b0481d8-888c-4de3-ac5e-53ac8d762fe4?from=github-tech) |
 | **Intercept** | Analytics & Intelligence, Intern | Toronto, ON<br><sub>Remote</sub> | Summer 2027<br><sub>12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/e20bb14e-ac3c-4390-b4fc-2c35f5bd3ad4?from=github-tech) |
