@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**234 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**235 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Dorval, Montréal, Calgary and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 60 | 6 |
 | [Data & Analytics](#data--analytics) | 52 | 7 |
-| [AI & Machine Learning](#ai--machine-learning) | 25 | 0 |
+| [AI & Machine Learning](#ai--machine-learning) | 26 | 1 |
 | [IT & Infrastructure](#it--infrastructure) | 22 | 3 |
 | [Cybersecurity](#cybersecurity) | 7 | 4 |
 | [Product & Project Management](#product--project-management) | 52 | 7 |
@@ -155,10 +155,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## AI & Machine Learning
 
-<sub>25 open roles</sub>
+<sub>26 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Rockwell Automation** | Robotics Research – Computer Vision, Co-op | Waterloo, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/43cb5421-8125-44ea-8302-843bde0dc324?from=github-tech) |
 | **Wayve** | FORGE, Intern | Vancouver, BC<br><sub>Remote</sub> | 4, 5 or 6 months | Dec 2 | [Apply ↗](https://coawp.com/go/cf45e2b8-a67d-4925-90f6-7be4ee34366a?from=github-tech) |
 | **Analysis Group** | Senior Data Science, Intern | Montréal, QC | — | Dec 2 | [Apply ↗](https://coawp.com/go/65640e3a-0c41-40c8-88df-bbd7d79c977a?from=github-tech) |
 | **Qualcomm** | AI/​ML Research – Autonomous Agents, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/e7630468-9610-48f2-9f41-20aee093d61f?from=github-tech) |
