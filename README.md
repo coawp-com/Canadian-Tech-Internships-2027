@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**320 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**322 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -18,7 +18,7 @@ If this list helps, star it so you can find it again and other students can find
 | [AI & Machine Learning](#ai--machine-learning) | 35 | 2 |
 | [IT & Infrastructure](#it--infrastructure) | 30 | 6 |
 | [Cybersecurity](#cybersecurity) | 8 | 3 |
-| [Product & Project Management](#product--project-management) | 63 | 15 |
+| [Product & Project Management](#product--project-management) | 65 | 17 |
 | [Design](#design) | 14 | 2 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
@@ -313,10 +313,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Product & Project Management
 
-<sub>63 open roles</sub>
+<sub>65 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **ANDRITZ** | IT Coordination – Business Analysis, Intern | Pointe-Claire, QC | — | Dec 16 | [Apply ↗](https://coawp.com/go/4ac092bc-77ed-4607-b05a-7f61734f5e62?from=github-tech) |
+| ↳ | IT Coordinator /​ Business Analyst, Intern | Pointe-Claire, QC | — | Dec 16 | [Apply ↗](https://coawp.com/go/1d202e16-cd04-4157-8578-28ae7fd4b349?from=github-tech) |
 | **BGIS** | Project Management, Intern | Markham, ON<br>Ottawa, ON | 4 months | Dec 16 | [Apply ↗](https://coawp.com/go/5d07165f-8a1c-4e97-b7e0-499a6cd9afa9?from=github-tech) |
 | **Turner & Townsend** | Advisory, Co-op | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/2631dbbe-dbea-4532-a3f5-d85915740c3c?from=github-tech) |
 | **CDPQ** | Digital Strategy and Governance, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/de5ac0fd-540d-4c8d-8e6c-87a9cbc2a7bd?from=github-tech) |
