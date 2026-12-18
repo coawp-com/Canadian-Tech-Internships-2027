@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**322 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**324 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -13,19 +13,19 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 98 | 11 |
-| [Data & Analytics](#data--analytics) | 72 | 22 |
+| [Software Engineering](#software-engineering) | 97 | 11 |
+| [Data & Analytics](#data--analytics) | 74 | 24 |
 | [AI & Machine Learning](#ai--machine-learning) | 35 | 2 |
 | [IT & Infrastructure](#it--infrastructure) | 30 | 6 |
 | [Cybersecurity](#cybersecurity) | 8 | 3 |
-| [Product & Project Management](#product--project-management) | 65 | 17 |
+| [Product & Project Management](#product--project-management) | 66 | 18 |
 | [Design](#design) | 14 | 2 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
 
 ## Software Engineering
 
-<sub>98 open roles</sub>
+<sub>97 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -106,7 +106,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Intel** | Compiler Engineering Graduate, Intern | Toronto, ON | — | Oct 21 | [Apply ↗](https://coawp.com/go/e2a4b2a3-17b9-49b8-8ec8-c6f8dff53141?from=github-tech) |
 | **Rakuten Kobo** | eReader Quality Assurance, Intern | Toronto, ON | Winter 2027<br><sub>12 months</sub> | Oct 21 | [Apply ↗](https://coawp.com/go/a1d18de1-c0a9-45fb-849e-57453b9f1ba2?from=github-tech) |
 | **Citco** | Software Engineering, Intern | Toronto, ON | — | Oct 19 | [Apply ↗](https://coawp.com/go/60c820f2-ac45-41d0-8c9b-dc8cce9f7a92?from=github-tech) |
-| **Qualcomm** | Automotive Engineering, Intern | Markham, ON | Summer 2027<br><sub>16 months</sub> | Oct 15 | [Apply ↗](https://coawp.com/go/752b965f-91ee-4c1f-b034-af4a1c6bd448?from=github-tech) |
 | **Astera Labs** | Firmware Engineer, Co-op | Canada | — | Oct 13 | [Apply ↗](https://coawp.com/go/1a5703e2-1d48-4032-bc76-a43d8d29d5bb?from=github-tech) |
 | ↳ | Firmware Engineer, Co-op | Vancouver, BC | — | Oct 13 | [Apply ↗](https://coawp.com/go/52e0fd2e-6ce1-427d-9852-99d38dcdb2ff?from=github-tech) |
 | **SOTI** | Software Developer, Intern | Mississauga, ON | Winter 2027<br><sub>12 months</sub> | Oct 12 | [Apply ↗](https://coawp.com/go/8efe84ec-df8e-4379-aac4-027e4663b215?from=github-tech) |
@@ -132,13 +131,15 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>72 open roles</sub>
+<sub>74 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **CN** | Energy Management – Network Operations, Intern | Edmonton, AB | — | Dec 16 | [Apply ↗](https://coawp.com/go/295adbf7-225c-4d8d-bc1e-a2afa36e5c4d?from=github-tech) |
 | ↳ | Market Analyst – Bulk, Intern | Calgary, AB | — | Dec 16 | [Apply ↗](https://coawp.com/go/60d16771-be98-412c-86be-a68ba5748f29?from=github-tech) |
 | **Halton Region** | Employment Surveyor, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/b2231fff-aba7-4065-a4f3-1491595d29eb?from=github-tech) |
+| **TechInsights** | Junior Data Analyst, Co-op | Ottawa, ON | Winter 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/11546001-48c0-4b98-9c53-d59898840d4b?from=github-tech) |
+| **Trans Mountain** | Enablement & Innovation, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/d1164eec-e6ea-4d4c-8bcb-2d34bab47596?from=github-tech) |
 | **FanDuel** | Research & Insights, Co-op | Toronto, ON | Winter, Summer 2027<br><sub>8 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/33b09769-aa1d-4edd-9561-f711a1737e7a?from=github-tech) |
 | **Township of Springwater** | Information Technology – GIS, Student | Ontario | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/93885683-1630-42a3-8f41-d668e7f0daa2?from=github-tech) |
 | **CN** | Environmental Data Analytics and Dashboards, Intern | Toronto, ON | — | Dec 15 | [Apply ↗](https://coawp.com/go/984ad1bf-7bbf-45ce-8bb5-4211fa6af8bc?from=github-tech) |
@@ -313,10 +314,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Product & Project Management
 
-<sub>65 open roles</sub>
+<sub>66 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Pharmascience** | Portfolio Management – Leaders of Tomorrow, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/80fd488f-291c-4ede-aa8e-068af5920dc8?from=github-tech) |
 | **ANDRITZ** | IT Coordination – Business Analysis, Intern | Pointe-Claire, QC | — | Dec 16 | [Apply ↗](https://coawp.com/go/4ac092bc-77ed-4607-b05a-7f61734f5e62?from=github-tech) |
 | ↳ | IT Coordinator /​ Business Analyst, Intern | Pointe-Claire, QC | — | Dec 16 | [Apply ↗](https://coawp.com/go/1d202e16-cd04-4157-8578-28ae7fd4b349?from=github-tech) |
 | **BGIS** | Project Management, Intern | Markham, ON<br>Ottawa, ON | 4 months | Dec 16 | [Apply ↗](https://coawp.com/go/5d07165f-8a1c-4e97-b7e0-499a6cd9afa9?from=github-tech) |
