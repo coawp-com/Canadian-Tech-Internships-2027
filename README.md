@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**322 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**323 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 97 | 2 |
-| [Data & Analytics](#data--analytics) | 74 | 10 |
+| [Data & Analytics](#data--analytics) | 75 | 11 |
 | [AI & Machine Learning](#ai--machine-learning) | 34 | 2 |
 | [IT & Infrastructure](#it--infrastructure) | 29 | 4 |
 | [Cybersecurity](#cybersecurity) | 8 | 0 |
@@ -131,10 +131,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>74 open roles</sub>
+<sub>75 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Federal Bridge Corporation** | Geographical Information System, Intern | Ontario | — | Dec 21 | [Apply ↗](https://coawp.com/go/f6362902-c925-4c4d-b1de-4572d98265c8?from=github-tech) |
 | **CN** | Energy Management – Network Operations, Intern | Edmonton, AB | — | Dec 16 | [Apply ↗](https://coawp.com/go/295adbf7-225c-4d8d-bc1e-a2afa36e5c4d?from=github-tech) |
 | ↳ | Market Analyst – Bulk, Intern | Calgary, AB | — | Dec 16 | [Apply ↗](https://coawp.com/go/60d16771-be98-412c-86be-a68ba5748f29?from=github-tech) |
 | **Halton Region** | Employment Surveyor, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/b2231fff-aba7-4065-a4f3-1491595d29eb?from=github-tech) |
