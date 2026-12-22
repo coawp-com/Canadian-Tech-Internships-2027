@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**335 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**336 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 98 | 5 |
+| [Software Engineering](#software-engineering) | 99 | 6 |
 | [Data & Analytics](#data--analytics) | 80 | 13 |
 | [AI & Machine Learning](#ai--machine-learning) | 34 | 2 |
 | [IT & Infrastructure](#it--infrastructure) | 31 | 4 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>98 open roles</sub>
+<sub>99 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -34,6 +34,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **OPG** | Computer Science & IT, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/5b8be853-8cde-4861-8941-94a859010314?from=github-tech) |
 | **Canada Life** | DevOps & Technology Scholarship Award, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/b05fc118-a331-4384-b23d-ecbc45180cfc?from=github-tech) |
 | **Nuclear Promise X** | Software Developer, Co-op | Ontario<br><sub>Hybrid</sub> | Winter 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/05792aa5-5636-42f3-947a-b264662b98a3?from=github-tech) |
+| **HUB International** | Programmer Analyst, Student | Edmonton, AB | 4 months | Dec 16 | [Apply ↗](https://coawp.com/go/9deb3ce6-ac23-480e-81ea-49689044ce2d?from=github-tech) |
 | **Capital One** | Backend Software Engineer – BackToTheCRedit, Intern | Toronto, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/4239607e-04f3-4150-a248-57f4ae4646eb?from=github-tech) |
 | ↳ | Backend Software Engineer – Customer Acquisitions, Intern | Toronto, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/5e896c45-ae0a-4b56-9dd0-814955209eed?from=github-tech) |
 | ↳ | Full Stack Software Engineer – Integrated Storefront, Intern | Toronto, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/4b94a43e-0722-45e9-9ae3-c670939d95c5?from=github-tech) |
