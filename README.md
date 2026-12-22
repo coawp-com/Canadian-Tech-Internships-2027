@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**322 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**323 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -18,7 +18,7 @@ If this list helps, star it so you can find it again and other students can find
 | [AI & Machine Learning](#ai--machine-learning) | 33 | 1 |
 | [IT & Infrastructure](#it--infrastructure) | 30 | 3 |
 | [Cybersecurity](#cybersecurity) | 8 | 0 |
-| [Product & Project Management](#product--project-management) | 67 | 8 |
+| [Product & Project Management](#product--project-management) | 68 | 8 |
 | [Design](#design) | 15 | 5 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
@@ -310,7 +310,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Product & Project Management
 
-<sub>67 open roles</sub>
+<sub>68 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -338,6 +338,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **TC Energy** | Projects Mainline East, Intern | Calgary, AB | Summer 2027<br><sub>16 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/63ab59b9-20a9-4ecc-807e-1e860ef09fed?from=github-tech) |
 | **Mackenzie Investments** | Product Innovation & Development, Intern | Ontario | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/ade72e2e-9705-4bf6-a327-ed1b24ddfea6?from=github-tech) |
 | **Aecon** | Project Coordinator, Co-op | Toronto, ON | 12 months | Dec 9 | [Apply ↗](https://coawp.com/go/1b74391a-7c9b-4f58-8703-c888b7ab545b?from=github-tech) |
+| **AtkinsRéalis** | Project Coordinator, Co-op | Canada | — | Dec 9 | [Apply ↗](https://coawp.com/go/d15867e0-ac92-4e83-8a30-aef79775a579?from=github-tech) |
 | **Trans Mountain** | Project Management Office, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/a4c9124c-475b-4871-9352-9e726024cdaa?from=github-tech) |
 | **De Havilland Aircraft of Canada** | Project Engineering, Intern | Mississauga, ON | Winter 2027<br><sub>12 or 16 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/59da93b5-a8cd-4c52-8612-dbc2b2f09f5e?from=github-tech) |
 | **Apotex** | Project Coordinator – TT & PLCM GEM, Student | Toronto, ON | 12 months | Dec 7 | [Apply ↗](https://coawp.com/go/2dfcdf25-f8fe-4923-b08f-979e4ad00c6d?from=github-tech) |
