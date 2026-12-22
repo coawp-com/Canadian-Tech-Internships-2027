@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-**322 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**323 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -14,12 +14,12 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 96 | 4 |
-| [Data & Analytics](#data--analytics) | 75 | 12 |
-| [AI & Machine Learning](#ai--machine-learning) | 33 | 2 |
-| [IT & Infrastructure](#it--infrastructure) | 30 | 4 |
+| [Data & Analytics](#data--analytics) | 75 | 9 |
+| [AI & Machine Learning](#ai--machine-learning) | 33 | 1 |
+| [IT & Infrastructure](#it--infrastructure) | 30 | 3 |
 | [Cybersecurity](#cybersecurity) | 8 | 0 |
-| [Product & Project Management](#product--project-management) | 66 | 12 |
-| [Design](#design) | 14 | 4 |
+| [Product & Project Management](#product--project-management) | 66 | 8 |
+| [Design](#design) | 15 | 5 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
 
@@ -387,10 +387,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Design
 
-<sub>14 open roles</sub>
+<sub>15 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **OPG** | Communications & Graphic Design, Co-op | Pickering, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/fb018e7d-f21e-4516-a3b0-2ee02fdbe5a7?from=github-tech) |
 | **CIRO** | Digital Content & Interactive Reporting, Intern | Toronto, ON | 8 months | Dec 18 | [Apply ↗](https://coawp.com/go/509e7f39-ca30-43a2-8d52-c24c12f1d675?from=github-tech) |
 | **BGIS** | Interior Design, Intern | Markham, ON<br>Toronto, ON | 4 months | Dec 18 | [Apply ↗](https://coawp.com/go/4ad39485-cce5-4c2a-abc1-195b7d92e4af?from=github-tech) |
 | **Menasha Corporation** | Graphic Design, Intern | Brampton, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/4ae10a75-5d71-44e1-a06e-c5ac1f6db704?from=github-tech) |
