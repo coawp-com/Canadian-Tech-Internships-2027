@@ -8,15 +8,15 @@ Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winte
 
 ## New this week
 
-<sub>The newest 5 of 42 added in the past 7 days</sub>
+<sub>The newest 6 of 42 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Techo-Bloc** | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/87ca0ae6-39a0-4c6e-89ed-b6860ebb5756?from=github-tech) |
+| ↳ | Data Engineering, Intern | [Saint-Hubert, QC](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=software,data,it_security,product_design&company=techo-bloc&q=%22Data%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=tech)</sub> | Winter 2027<br><sub>11 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech) |
+| ↳ | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/858496cb-6969-47f4-bace-cc715cd83f56?from=github-tech) |
 | **Kepler Communications** | Embedded Software Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4, 8 or 12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/103d7f0b-43a3-41b6-99ea-a220acb6f0ba?from=github-tech) |
 | **Chubb** | Analytics, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/f73413c3-a460-4b97-b335-3d3a8547e7cd?from=github-tech) |
-| **Pharmascience** | Market Access, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/34111d90-33a6-46c7-8421-e2eb54921649?from=github-tech) |
-| **Techo-Bloc** | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/4f217f43-ed86-4959-82f7-787abc03c7f1?from=github-tech) |
-| ↳ | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/73fa4b9f-0f88-44d9-af71-ef310c839961?from=github-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -158,9 +158,9 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Techo-Bloc** | Data Engineering, Intern | [Saint-Hubert, QC](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=software,data,it_security,product_design&company=techo-bloc&q=%22Data%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=tech)</sub> | Winter 2027<br><sub>11 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech) |
 | **Chubb** | Analytics, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/f73413c3-a460-4b97-b335-3d3a8547e7cd?from=github-tech) |
 | **Pharmascience** | Market Access, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/34111d90-33a6-46c7-8421-e2eb54921649?from=github-tech) |
-| **Techo-Bloc** | Data Engineering, Intern | [Saint-Hubert, QC](https://coawp.com/go/e362c73e-7c00-428d-993f-283f63281a32?from=github-tech)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=software,data,it_security,product_design&company=techo-bloc&q=%22Data%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=tech)</sub> | Winter 2027<br><sub>11 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/e362c73e-7c00-428d-993f-283f63281a32?from=github-tech) |
 | **Alstom** | Methods and Tools, Intern<br><sub>Requires French</sub> | Saint-Bruno, QC | — | Dec 21 | [Apply ↗](https://coawp.com/go/55e9b87e-fc92-4978-bd1c-788ac20f2c22?from=github-tech) |
 | **CN** | Engineering – Advanced Technology, Intern | Edmonton, AB | — | Dec 21 | [Apply ↗](https://coawp.com/go/9f584795-ea44-493d-a729-f5ca0ce585ad?from=github-tech) |
 | **Encepta** | Data Architecture, Co-op | Burnaby, BC<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/f19867ed-0aa9-4589-aa4f-f54df4b85a2a?from=github-tech) |
@@ -306,8 +306,8 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Techo-Bloc** | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/4f217f43-ed86-4959-82f7-787abc03c7f1?from=github-tech) |
-| ↳ | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/73fa4b9f-0f88-44d9-af71-ef310c839961?from=github-tech) |
+| **Techo-Bloc** | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/87ca0ae6-39a0-4c6e-89ed-b6860ebb5756?from=github-tech) |
+| ↳ | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/858496cb-6969-47f4-bace-cc715cd83f56?from=github-tech) |
 | **Saskatchewan Crop Insurance** | Service Desk Technician, Intern | Melville, SK | — | Dec 22 | [Apply ↗](https://coawp.com/go/b23e447e-9493-4c08-96ff-7deecb30fe37?from=github-tech) |
 | **Eldorado Gold Quebec** | Industrial Computer Engineering, Intern | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/3fe42213-155e-4b94-acba-fe9eb24f05ea?from=github-tech) |
 | **Mark Anthony Group** | Service Desk Technician, Co-op | Toronto, ON | Winter 2027<br><sub>8 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/a89c824c-df1c-4f75-bf17-c40314a7d76d?from=github-tech) |
