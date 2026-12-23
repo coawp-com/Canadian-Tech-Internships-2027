@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **384 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **382 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 111 | 8 |
+| [Software Engineering](#software-engineering) | 109 | 8 |
 | [Data & Analytics](#data--analytics) | 94 | 15 |
 | [AI & Machine Learning](#ai--machine-learning) | 37 | 2 |
 | [IT & Infrastructure](#it--infrastructure) | 38 | 7 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>111 open roles</sub>
+<sub>109 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -59,7 +59,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | ↳ | Full Stack Software Engineer – Team Sprout, Intern | Toronto, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/ccd83e23-4c6e-4e2b-a024-e2fd22121ca5?from=github-tech) |
 | ↳ | Full Stack Software Engineer – Team Tachyon One, Intern | Toronto, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/a4024fc0-effe-41fa-9632-111ec85dc9d5?from=github-tech) |
 | **CN** | Software Engineering Developer, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 13 | [Apply ↗](https://coawp.com/go/7f9d80c3-1e86-4b0e-8b8f-50179afade0a?from=github-tech) |
-| **Mastercard** | Software Engineer, Intern | [Vancouver, BC](https://coawp.com/go/7a0f024d-d7b4-438b-91c3-2886cf589357?from=github-tech)<br>[Toronto, ON](https://coawp.com/go/f0d4bab1-f807-4330-bb0a-c76968981c82?from=github-tech) | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/7a0f024d-d7b4-438b-91c3-2886cf589357?from=github-tech) |
 | **AlayaCare** | Fullstack Developer – Python, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/22bebacc-697f-4d40-bc94-a1490d958fe1?from=github-tech) |
 | **Scotiabank** | Velocity Analyst, Co-op | Toronto, ON | Fall 2027<br><sub>12 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/26338912-aa8a-433f-8b13-fc1de8b335bb?from=github-tech) |
 | **SOTI** | Quality Assurance Specialist, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/94a2a031-412d-4599-9338-24898f01487a?from=github-tech) |
