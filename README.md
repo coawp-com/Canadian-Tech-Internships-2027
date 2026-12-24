@@ -8,15 +8,15 @@ Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winte
 
 ## New this week
 
-<sub>The newest 7 of 42 added in the past 7 days</sub>
+<sub>The newest 6 of 45 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | AI Agent Developer and Sales Enablement, Intern | Ontario<br><sub>Remote</sub> | Summer 2027<br><sub>13 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/c60d865d-e87e-461d-8743-1e391aa2897d?from=github-tech) |
+| ↳ | Engineering AI Development, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/e30af841-dff1-42a7-b892-f5e0628c99d0?from=github-tech) |
+| ↳ | Engineering Data Analytics, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/ace094ce-7cca-4937-a984-fc28b094394f?from=github-tech) |
 | **Techo-Bloc** | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/87ca0ae6-39a0-4c6e-89ed-b6860ebb5756?from=github-tech) |
 | ↳ | Data Engineering, Intern | [Saint-Hubert, QC](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=software,data,it_security,product_design&company=techo-bloc&q=%22Data%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=tech)</sub> | Winter 2027<br><sub>11 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech) |
-| ↳ | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/858496cb-6969-47f4-bace-cc715cd83f56?from=github-tech) |
-| **CN** | Engineering – Advanced Technology, Intern | [Montréal-Est, QC](https://coawp.com/go/9db2a9c0-651e-434f-9b4e-12282c05e77b?from=github-tech)<br>[Edmonton, AB](https://coawp.com/go/9f584795-ea44-493d-a729-f5ca0ce585ad?from=github-tech) | — | Dec 22 | [Apply ↗](https://coawp.com/go/9db2a9c0-651e-434f-9b4e-12282c05e77b?from=github-tech) |
-| **Chubb** | Analytics, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/f73413c3-a460-4b97-b335-3d3a8547e7cd?from=github-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -25,9 +25,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 106 | 7 |
-| [Data & Analytics](#data--analytics) | 95 | 16 |
-| [AI & Machine Learning](#ai--machine-learning) | 36 | 2 |
+| [Software Engineering](#software-engineering) | 106 | 8 |
+| [Data & Analytics](#data--analytics) | 95 | 17 |
+| [AI & Machine Learning](#ai--machine-learning) | 36 | 3 |
 | [IT & Infrastructure](#it--infrastructure) | 37 | 7 |
 | [Cybersecurity](#cybersecurity) | 9 | 0 |
 | [Product & Project Management](#product--project-management) | 74 | 6 |
@@ -41,6 +41,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Engineering AI Development, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/e30af841-dff1-42a7-b892-f5e0628c99d0?from=github-tech) |
 | **Deloitte** | Tech & Transformation – Engineering, Co-op | Montréal, QC | — | Dec 21 | [Apply ↗](https://coawp.com/go/c57e341f-8cb5-4fa1-94e2-e65d7a2ce562?from=github-tech) |
 | **Encepta** | Software Developer, Co-op | Burnaby, BC<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/2e5d2120-98a2-4025-aa60-a84cef4fe464?from=github-tech) |
 | **NRT Technology** | QA Coordinator – JG Loyalty Platform, Co-op | Toronto, ON | — | Dec 21 | [Apply ↗](https://coawp.com/go/1d6e8f30-c54a-4cc8-adc7-20193a03c2f1?from=github-tech) |
@@ -78,7 +79,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Qualcomm** | Embedded Software Engineering, Intern | Markham, ON | Summer 2027<br><sub>16 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/6d3d0a45-ca1b-4fac-9074-7d688f306026?from=github-tech) |
 | **CN** | Onboard and Network Developer, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/87fb2700-caec-477f-9e79-80e10a410064?from=github-tech) |
 | **Intercept** | Solutions Engineering, Co-op | Toronto, ON<br><sub>Remote</sub> | Summer 2027<br><sub>12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/7454b0df-0e92-4e19-a020-47c30a5d568e?from=github-tech) |
-| **Celestica** | Engineering AI Development, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/e30af841-dff1-42a7-b892-f5e0628c99d0?from=github-tech) |
 | **SOTI** | Software Developer – XSight, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/1d15ffd4-3215-41db-a143-a3522b93d98f?from=github-tech) |
 | **Brave** | Software Development – Web3 Core, Intern | Canada | 4 months | Nov 23 | [Apply ↗](https://coawp.com/go/8d780f47-925c-4e88-9067-87c3e6c54395?from=github-tech) |
 | **SOTI** | Software Developer, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Nov 22 | [Apply ↗](https://coawp.com/go/0477b3d6-c8ae-487b-a21a-e6dc1f98bb9e?from=github-tech) |
@@ -156,6 +156,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Engineering Data Analytics, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/ace094ce-7cca-4937-a984-fc28b094394f?from=github-tech) |
 | **Techo-Bloc** | Data Engineering, Intern | [Saint-Hubert, QC](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=software,data,it_security,product_design&company=techo-bloc&q=%22Data%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=tech)</sub> | Winter 2027<br><sub>11 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/1427e408-9ed2-45f9-8c37-2918ecbfdd0f?from=github-tech) |
 | **CN** | Engineering – Advanced Technology, Intern | [Montréal-Est, QC](https://coawp.com/go/9db2a9c0-651e-434f-9b4e-12282c05e77b?from=github-tech)<br>[Edmonton, AB](https://coawp.com/go/9f584795-ea44-493d-a729-f5ca0ce585ad?from=github-tech) | — | Dec 22 | [Apply ↗](https://coawp.com/go/9db2a9c0-651e-434f-9b4e-12282c05e77b?from=github-tech) |
 | **Chubb** | Analytics, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/f73413c3-a460-4b97-b335-3d3a8547e7cd?from=github-tech) |
@@ -234,7 +235,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Intercept** | Analytics & Intelligence, Intern | Toronto, ON<br><sub>Remote</sub> | Summer 2027<br><sub>12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/e20bb14e-ac3c-4390-b4fc-2c35f5bd3ad4?from=github-tech) |
 | **Elk Valley Resources** | Business Administration – Maintenance Excellence, Co-op | Sparwood, BC | Summer 2027<br><sub>8 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/c1f39355-bdbf-4a26-9782-67ad26b49004?from=github-tech) |
 | **Bruce Power** | Data Analytics Development, Intern | Canada | Summer 2027<br><sub>4 months</sub> | Nov 25 | [Apply ↗](https://coawp.com/go/900b741f-9c89-43a1-933c-c43c448796f9?from=github-tech) |
-| **Celestica** | Engineering Data Analytics, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/ace094ce-7cca-4937-a984-fc28b094394f?from=github-tech) |
 | **BMO** | Commercial Banking Rotational, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/14dd3b26-9065-4b66-b050-426df8204b79?from=github-tech) |
 | **Canadian Solar** | Data Engineering, Intern | Kitchener, ON<br><sub>Hybrid</sub> | — | Nov 18 | [Apply ↗](https://coawp.com/go/8e49a22b-6732-4b10-86e1-d9eae2e3fcbd?from=github-tech) |
 | **Kingston Midstream** | Data Science, Co-op | Calgary, AB | — | Nov 13 | [Apply ↗](https://coawp.com/go/27076b63-7f8d-47f9-9c2e-c0d68a125622?from=github-tech) |
@@ -258,6 +258,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | AI Agent Developer and Sales Enablement, Intern | Ontario<br><sub>Remote</sub> | Summer 2027<br><sub>13 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/c60d865d-e87e-461d-8743-1e391aa2897d?from=github-tech) |
 | **Alstom** | Data Science & AI – Quality, Intern<br><sub>Requires French</sub> | Saint-Bruno, QC | Winter 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/d0392f2f-c175-415f-87b5-090f1434a8e8?from=github-tech) |
 | **Proofpoint** | AI Engineer, Co-op | Toronto, ON | 6 months | Dec 17 | [Apply ↗](https://coawp.com/go/1fcb110c-9344-400a-a39a-78f64fc98b51?from=github-tech) |
 | **Superhuman** | Machine Learning Research, Intern | Toronto, ON<br>NY<br><sub>Hybrid</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/5c5fa32d-bad7-48b9-bbe8-08611620db2b?from=github-tech) |
@@ -273,7 +274,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Qualcomm** | AI/​ML Research – Autonomous Agents, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/e7630468-9610-48f2-9f41-20aee093d61f?from=github-tech) |
 | **Wayve** | Spatial AI, Intern | Vancouver, BC<br><sub>Hybrid</sub> | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/0237a0e8-b82d-418d-8e7c-b28d6268bcd6?from=github-tech) |
 | **KPMG** | AI Builder, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/4b19cca8-ba3d-4f7d-9c47-161adb2f7aa1?from=github-tech) |
-| **Celestica** | AI Agent Developer and Sales Enablement, Intern | Ontario<br><sub>Remote</sub> | Summer 2027<br><sub>13 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/c60d865d-e87e-461d-8743-1e391aa2897d?from=github-tech) |
 | **Georgian** | Physical AI & Robotics, Intern | Toronto, ON<br><sub>Hybrid</sub> | — | Nov 19 | [Apply ↗](https://coawp.com/go/f631fd63-a2ea-4a07-be3f-27266b0bc40e?from=github-tech) |
 | **Qualcomm** | AI/​Machine Learning, Intern | Markham, ON | Summer 2027<br><sub>16 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/a2aa07d0-653a-4d9c-8f45-e1fe118aa41e?from=github-tech) |
 | **Workday** | Machine Learning Engineer, Intern | Vancouver, BC<br>Toronto, ON<br><sub>Hybrid</sub> | Winter, Summer 2027<br><sub>3 or 6 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/30ac3022-ac94-417a-9288-03af294a7f9c?from=github-tech) |
