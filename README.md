@@ -2,13 +2,13 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **387 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **389 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 48 added in the past 7 days</sub>
+<sub>The newest 5 of 50 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 110 | 10 |
-| [Data & Analytics](#data--analytics) | 102 | 21 |
+| [Software Engineering](#software-engineering) | 111 | 11 |
+| [Data & Analytics](#data--analytics) | 103 | 22 |
 | [AI & Machine Learning](#ai--machine-learning) | 34 | 3 |
 | [IT & Infrastructure](#it--infrastructure) | 40 | 7 |
 | [Cybersecurity](#cybersecurity) | 10 | 1 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>110 open roles</sub>
+<sub>111 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -45,6 +45,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Celestica** | Engineering AI Development, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/e30af841-dff1-42a7-b892-f5e0628c99d0?from=github-tech) |
 | **Protocase /​ 45Drives** | Software Development, Co-op | Sydney, NS | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/342c0da7-b9e8-47af-8a42-73a31142ca72?from=github-tech) |
 | **SOTI** | Software Developer – DevOps, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/3be1287e-812a-49c2-9ba2-0b93b0f77478?from=github-tech) |
+| **Sun Life** | Associate Software Engineer – Mainframe, Intern | Waterloo, ON | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/3c78a8f5-b9b9-450f-ae6f-6e1b63f14a3f?from=github-tech) |
 | **Kepler Communications** | Guidance, Navigation and Control (GNC) Software, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>8 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/02bacb48-e5f0-49a4-aed7-6e3a77faba83?from=github-tech) |
 | **SOTI** | Performance Engineer, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/adbffb71-705d-4b14-afe1-8c4869ba54fd?from=github-tech) |
 | **Deloitte** | Tech & Transformation – Engineering, Co-op | Montréal, QC | — | Dec 21 | [Apply ↗](https://coawp.com/go/c57e341f-8cb5-4fa1-94e2-e65d7a2ce562?from=github-tech) |
@@ -156,7 +157,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>102 open roles</sub>
+<sub>103 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -175,6 +176,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **GVF Group** | Junior AgInt Specialist, Intern | Cambridge, ON<br><sub>Hybrid</sub> | 8 months | Dec 21 | [Apply ↗](https://coawp.com/go/ede67200-199a-4d4f-9ce3-ed02a93ed045?from=github-tech) |
 | **RBC** | Data Analyst – Treasury Data, AI Analytics, Intern | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/eff741c6-5ebf-4b0b-975c-1a82a536d467?from=github-tech) |
 | ↳ | Strategic Execution Program – Data & Analytics, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/47596c0f-5996-446e-bd6c-2afd7c395edc?from=github-tech) |
+| **Sun Life** | Data Analyst, Intern | Waterloo, ON<br>York, AB<br><sub>+1 more</sub> | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1ecc628f-66ff-4313-8bc0-1db3be6465b1?from=github-tech) |
 | **Federal Bridge Corporation** | Geographical Information System, Intern | Ontario | — | Dec 21 | [Apply ↗](https://coawp.com/go/f6362902-c925-4c4d-b1de-4572d98265c8?from=github-tech) |
 | **Keyera** | Leak Detection, Co-op | Calgary, AB | 8 months | Dec 20 | [Apply ↗](https://coawp.com/go/c31a0610-cae2-4d43-b378-82fcfe162641?from=github-tech) |
 | **OPG** | Data Analytics & Supply Chain, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/485e4286-bbd9-471e-8965-69020f8b230a?from=github-tech) |
