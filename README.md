@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **368 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **367 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Mississauga and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 103 | 5 |
 | [Data & Analytics](#data--analytics) | 94 | 15 |
-| [AI & Machine Learning](#ai--machine-learning) | 34 | 2 |
+| [AI & Machine Learning](#ai--machine-learning) | 33 | 2 |
 | [IT & Infrastructure](#it--infrastructure) | 37 | 4 |
 | [Cybersecurity](#cybersecurity) | 9 | 0 |
 | [Product & Project Management](#product--project-management) | 75 | 4 |
@@ -250,7 +250,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## AI & Machine Learning
 
-<sub>34 open roles</sub>
+<sub>33 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -264,7 +264,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **DFX5** | AI Engineer, Intern | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 9 | [Apply ↗](https://coawp.com/go/8863da1f-0bcd-4aea-9752-789e3ad0b84c?from=github-tech) |
 | **Proofpoint** | AI Integration, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/540810cb-29f7-4f55-a419-53fc59948d41?from=github-tech) |
 | **Rockwell Automation** | Robotics Research – Computer Vision, Co-op | Waterloo, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/43cb5421-8125-44ea-8302-843bde0dc324?from=github-tech) |
-| **Jonas Software** | AI & Research – M&A, Intern | Markham, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/695da537-fb87-4fdf-8a5f-94f8bd6cc6a7?from=github-tech) |
 | **Wayve** | FORGE, Intern | Vancouver, BC<br><sub>Hybrid</sub> | 4, 5 or 6 months | Dec 2 | [Apply ↗](https://coawp.com/go/cf45e2b8-a67d-4925-90f6-7be4ee34366a?from=github-tech) |
 | **Analysis Group** | Senior Data Science, Intern | Montréal, QC | — | Dec 2 | [Apply ↗](https://coawp.com/go/65640e3a-0c41-40c8-88df-bbd7d79c977a?from=github-tech) |
 | **Qualcomm** | AI/​ML Research – Autonomous Agents, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/e7630468-9610-48f2-9f41-20aee093d61f?from=github-tech) |
