@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **363 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **364 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 107 | 10 |
-| [Data & Analytics](#data--analytics) | 97 | 19 |
+| [Data & Analytics](#data--analytics) | 98 | 19 |
 | [AI & Machine Learning](#ai--machine-learning) | 29 | 3 |
 | [IT & Infrastructure](#it--infrastructure) | 36 | 7 |
 | [Cybersecurity](#cybersecurity) | 7 | 1 |
@@ -153,7 +153,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>97 open roles</sub>
+<sub>98 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -198,7 +198,8 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **ARC Resources** | Data Services, Co-op | Calgary, AB | Summer 2027<br><sub>12 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/7c6af63f-76e6-48f5-b410-623cac7c02dc?from=github-tech) |
 | ↳ | Enablement and Reporting, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/f2b7b362-fbfa-4615-9c61-f6aca714b1f1?from=github-tech) |
 | **City of Woodstock** | GIS, Co-op | Woodstock, ON | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/d04c55b0-b91a-4e16-9cfb-aa30bc770f30?from=github-tech) |
-| **RBC** | Data Analyst, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/4869265f-fb91-494f-9d65-1a990290dd21?from=github-tech) |
+| **RBC** | Data Analyst – Commercial Banking, Intern | Toronto, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/029b547e-949b-49d7-8d4d-68cf019e8a0f?from=github-tech) |
+| ↳ | Data Analyst, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/4869265f-fb91-494f-9d65-1a990290dd21?from=github-tech) |
 | ↳ | Data Specialists – Technology & Operations, Intern | Toronto, ON<br>Halifax, NS | Summer 2027<br><sub>4 or 12 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/cd4aca29-56ae-438c-a7c6-7b88d6444eb7?from=github-tech) |
 | ↳ | Reference Data Analyst, Intern | Halifax, NS | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/7a8a033b-84e9-4540-ac24-13fbfc376bd7?from=github-tech) |
 | **Scotiabank** | Canadian Banking – Technology & Analysis, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/85fc0ed6-8e7c-4914-a3c3-dae46ebce350?from=github-tech) |
