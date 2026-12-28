@@ -8,7 +8,7 @@ Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winte
 
 ## New this week
 
-<sub>The newest 5 of 30 added in the past 7 days</sub>
+<sub>The newest 5 of 31 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Software Engineering](#software-engineering) | 107 | 7 |
 | [Data & Analytics](#data--analytics) | 98 | 11 |
 | [AI & Machine Learning](#ai--machine-learning) | 29 | 2 |
-| [IT & Infrastructure](#it--infrastructure) | 36 | 6 |
+| [IT & Infrastructure](#it--infrastructure) | 36 | 7 |
 | [Cybersecurity](#cybersecurity) | 7 | 1 |
 | [Product & Project Management](#product--project-management) | 71 | 3 |
 | [Design](#design) | 16 | 0 |
@@ -301,6 +301,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **FPInnovations** | IT, Student<br><sub>Requires French</sub> | Pointe-Claire, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/78a0c6c4-45c1-4f90-8618-b85b932a0d1a?from=github-tech) |
+| **Gerdau** | IT, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/3fdc61de-a0d9-4785-ad00-f9da48cd909a?from=github-tech) |
 | **Techo-Bloc** | IT Support Technician, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027<br><sub>5 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/87ca0ae6-39a0-4c6e-89ed-b6860ebb5756?from=github-tech) |
 | ↳ | IT Support, Intern<br><sub>Requires French</sub> | Saint-Hubert, QC | Winter 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/858496cb-6969-47f4-bace-cc715cd83f56?from=github-tech) |
 | **PCL Construction** | Business Technology, Intern | Richmond, BC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/0a684086-f555-45ec-aa33-ed89fc775742?from=github-tech) |
@@ -324,7 +325,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Elk Valley Resources** | Operational Technology, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/24d0f435-a6df-4260-a0a7-50d7933a1617?from=github-tech) |
 | ↳ | Desktop Support, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/fcb40eec-1162-4fa7-a7cf-0978b01dbde2?from=github-tech) |
 | **PBS Systems** | Accounting Support Analyst, Intern | Calgary, AB | 6 months | Nov 25 | [Apply ↗](https://coawp.com/go/6513779f-8c25-4c2d-be86-0f3332905482?from=github-tech) |
-| **Gerdau** | IT, Intern | Whitby, ON | 16 months | Nov 24 | [Apply ↗](https://coawp.com/go/3fdc61de-a0d9-4785-ad00-f9da48cd909a?from=github-tech) |
 | **Vidéotron** | IT, Intern | Montréal, QC<br><sub>Remote</sub> | — | Nov 24 | [Apply ↗](https://coawp.com/go/9614ae6b-ebb2-427f-8257-bdd6d6db8635?from=github-tech) |
 | **Johnson Electric** | IT, Co-op | Ancaster, ON | Winter 2027<br><sub>8 months</sub> | Nov 22 | [Apply ↗](https://coawp.com/go/e807f28e-3348-4aaf-8cd6-9f3937aada4f?from=github-tech) |
 | **Jonas Software** | DevOps, Intern | Toronto, ON | — | Nov 22 | [Apply ↗](https://coawp.com/go/8f497348-34dc-4ad7-bcec-e54c26ffdafc?from=github-tech) |
