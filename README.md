@@ -2,21 +2,21 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **367 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **368 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 23 added in the past 7 days</sub>
+<sub>The newest 5 of 24 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **CN** | Service Design, Intern | Edmonton, AB | — | Dec 28 | [Apply ↗](https://coawp.com/go/fc52e9e5-5a29-43ad-b1e3-2c46f6bbd66c?from=github-tech) |
 | **PCL Construction** | Business Systems Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/22f57f99-31bc-419a-9f94-c5781c274f58?from=github-tech) |
+| ↳ | Financial Systems Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/a2484218-b97d-48f0-a50d-654be445a3f1?from=github-tech) |
 | ↳ | Industrial Construction Technology Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/478cc344-0f25-420d-9afb-9e898265f95e?from=github-tech) |
 | ↳ | Software Developer, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/2ce47969-c6da-4d40-8af2-18ac2abe3ab8?from=github-tech) |
-| ↳ | Sustainability, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/83f64734-ff91-449b-9da2-376db5f1184c?from=github-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [AI & Machine Learning](#ai--machine-learning) | 29 | 1 |
 | [IT & Infrastructure](#it--infrastructure) | 37 | 5 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
-| [Product & Project Management](#product--project-management) | 72 | 3 |
+| [Product & Project Management](#product--project-management) | 73 | 4 |
 | [Design](#design) | 15 | 0 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
@@ -360,11 +360,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Product & Project Management
 
-<sub>72 open roles</sub>
+<sub>73 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **PCL Construction** | Business Systems Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/22f57f99-31bc-419a-9f94-c5781c274f58?from=github-tech) |
+| ↳ | Financial Systems Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/a2484218-b97d-48f0-a50d-654be445a3f1?from=github-tech) |
 | **Aecon** | Assistant Coordinator – Risk Management, Co-op | Montréal, QC | — | Dec 25 | [Apply ↗](https://coawp.com/go/e864ad78-1412-4eb7-b239-d76ec2c0cf22?from=github-tech) |
 | ↳ | Jr. Project Coordinator, Co-op | Kincardine, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/4eaaf8df-c19e-4d0d-9ef9-72bbf120aa3e?from=github-tech) |
 | **BDO Canada** | Functional Consulting – Business Applications, Co-op | Toronto, ON<br>Calgary, AB<br><sub>+2 more</sub> | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/c65afdcb-5e35-42b4-9561-8741d2eb4beb?from=github-tech) |
