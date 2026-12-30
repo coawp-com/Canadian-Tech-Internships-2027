@@ -2,21 +2,21 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **393 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **396 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 6 of 34 added in the past 7 days</sub>
+<sub>The newest 6 of 36 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Shinhan Bank Canada** | IT Security & Operations, Intern | Toronto, ON | — | Dec 30 | [Apply ↗](https://coawp.com/go/dc00ab20-53d1-4f93-8ae0-379d7d6648a4?from=github-tech) |
 | **Able Innovations** | Marketing, Co-op | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/a0a7fdf5-8779-4531-ac4f-20aad1d157dd?from=github-tech) |
 | **Celestica** | Communication Enablement – Business Excellence, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/58ee4bb2-e951-4d9b-9617-762a169b6682?from=github-tech) |
 | **Turner & Townsend** | Digital, Co-op | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/f7046b67-906d-4b2a-a8d5-20160fff1e1c?from=github-tech) |
 | **BMO** | Data Analyst, Co-op | [Toronto, ON](https://coawp.com/go/35f59cb1-15fe-4362-b5ce-a41410e6731c?from=github-tech)<br><sub>[+1 more posting](https://coawp.com/?near=6167865&radius=country&field=software,data,it_security,product_design&company=bmo&q=%22Data%20Analyst%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=tech)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/35f59cb1-15fe-4362-b5ce-a41410e6731c?from=github-tech) |
-| ↳ | Data Science Analyst – Audit AI & Analytics, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/0869453f-2bef-4df7-b7bf-144e19e5aa30?from=github-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Software Engineering](#software-engineering) | 114 | 7 |
 | [Data & Analytics](#data--analytics) | 112 | 13 |
 | [AI & Machine Learning](#ai--machine-learning) | 27 | 0 |
-| [IT & Infrastructure](#it--infrastructure) | 38 | 3 |
+| [IT & Infrastructure](#it--infrastructure) | 41 | 5 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
 | [Product & Project Management](#product--project-management) | 78 | 10 |
 | [Design](#design) | 17 | 1 |
@@ -314,11 +314,13 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## IT & Infrastructure
 
-<sub>38 open roles</sub>
+<sub>41 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Shinhan Bank Canada** | IT Security & Operations, Intern | Toronto, ON | — | Dec 30 | [Apply ↗](https://coawp.com/go/dc00ab20-53d1-4f93-8ae0-379d7d6648a4?from=github-tech) |
 | **CN** | Business Analyst – Service Desk, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/ce2e4909-2ea3-4db0-962a-b9981609412e?from=github-tech) |
+| **OMERS** | User Device Management, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/5ae047a1-47c9-4b6e-8a9c-4d5f10827b7f?from=github-tech) |
 | **PCL Construction** | Industrial Construction Technology Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/478cc344-0f25-420d-9afb-9e898265f95e?from=github-tech) |
 | **FPInnovations** | IT, Student<br><sub>Requires French</sub> | Pointe-Claire, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/78a0c6c4-45c1-4f90-8618-b85b932a0d1a?from=github-tech) |
 | **Gerdau** | IT, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/3fdc61de-a0d9-4785-ad00-f9da48cd909a?from=github-tech) |
@@ -356,6 +358,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Teknion** | Endpoint Support, Co-op | Toronto, ON | Winter 2027 | Oct 2 | [Apply ↗](https://coawp.com/go/f0a8281d-1437-4fc5-86e8-60d7c5c84114?from=github-tech) |
 | **StandardAero** | Scholar – IT, Intern | Winnipeg, MB<br>St. John's, NL | — | Sep 28 | [Apply ↗](https://coawp.com/go/5824bf9e-c4e0-4c53-8a59-ebe05b0ba87e?from=github-tech) |
 | **Musqueam Indian Band** | IT, Intern | Vancouver, BC | — | Jul 7 | [Apply ↗](https://coawp.com/go/946e8999-bc73-4f09-8f5a-c87d94929ed7?from=github-tech) |
+| **Amynta Group** | IT, Intern | Toronto, ON | — | May 3 | [Apply ↗](https://coawp.com/go/bc715896-5c98-4f3d-8fcd-37aa31773da1?from=github-tech) |
 
 <p align="right"><sub><a href="#canadian-tech-internships-2027">Back to top</a></sub></p>
 
