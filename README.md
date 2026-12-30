@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **389 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **395 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -25,19 +25,19 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 111 | 12 |
-| [Data & Analytics](#data--analytics) | 112 | 19 |
+| [Software Engineering](#software-engineering) | 114 | 12 |
+| [Data & Analytics](#data--analytics) | 113 | 19 |
 | [AI & Machine Learning](#ai--machine-learning) | 28 | 1 |
 | [IT & Infrastructure](#it--infrastructure) | 38 | 6 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
 | [Product & Project Management](#product--project-management) | 78 | 9 |
-| [Design](#design) | 15 | 0 |
+| [Design](#design) | 17 | 0 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
 
 ## Software Engineering
 
-<sub>111 open roles</sub>
+<sub>114 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -59,6 +59,9 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Encepta** | Software Developer, Co-op | Burnaby, BC<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/2e5d2120-98a2-4025-aa60-a84cef4fe464?from=github-tech) |
 | **Jonas Software** | AI Software Engineering, Intern | Markham, ON | Winter 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/d253eeca-b2cb-4e13-b448-c106dc12c33c?from=github-tech) |
 | **OPG** | Computer Science & IT, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/5b8be853-8cde-4861-8941-94a859010314?from=github-tech) |
+| **Activision Blizzard** | Programming and Automation, Intern<br><sub>Requires French</sub> | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/2d389b46-ceee-425f-be1d-945b00a994fa?from=github-tech) |
+| ↳ | Software Development, Co-op | Vancouver, BC | Summer 2027<br><sub>7 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/b15a7c80-e153-4f3c-8e2e-654a29917a27?from=github-tech) |
+| ↳ | UI Programming, Intern | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/ee2e13b8-360d-4a0e-9f11-3650072ec062?from=github-tech) |
 | **Canada Life** | DevOps & Technology Scholarship Award, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/b05fc118-a331-4384-b23d-ecbc45180cfc?from=github-tech) |
 | **Motorola Solutions** | Firmware Validation, Co-op | Vancouver, BC | — | Dec 17 | [Apply ↗](https://coawp.com/go/31fd211a-0e38-41e5-b22a-e9ac31ef72d9?from=github-tech) |
 | **Nuclear Promise X** | Software Developer, Co-op | Ontario<br><sub>Hybrid</sub> | Winter 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/05792aa5-5636-42f3-947a-b264662b98a3?from=github-tech) |
@@ -157,7 +160,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>112 open roles</sub>
+<sub>113 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -194,6 +197,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **OPG** | Data Analytics & Supply Chain, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/485e4286-bbd9-471e-8965-69020f8b230a?from=github-tech) |
 | **Rally Assets** | Impact Analyst, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/e87dbe00-64c4-4157-818f-08b808c5f414?from=github-tech) |
 | **iA Financial Group** | Investment Data Management and Governance Analyst, Student<br><sub>Requires French</sub> | Québec, QC<br>Montréal, QC | — | Dec 19 | [Apply ↗](https://coawp.com/go/8847c57f-00fe-4b7c-8b86-d6c8fae5bc64?from=github-tech) |
+| **Activision Blizzard** | Data Analytics, Co-op | Vancouver, BC | Summer 2027<br><sub>7 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/2ac0abac-20a5-4158-b20a-8662e48af021?from=github-tech) |
 | **RBC** | Data Analyst – Wealth Management, Intern | Richmond Hill, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/b215f06f-b13a-4f1d-8e00-a0ccc59b1ccd?from=github-tech) |
 | ↳ | Data Analyst, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/7d5a242d-e41a-4de5-a7f2-39906ee785c4?from=github-tech) |
 | **CN** | Energy Management – Network Operations, Intern | Edmonton, AB | — | Dec 16 | [Apply ↗](https://coawp.com/go/295adbf7-225c-4d8d-bc1e-a2afa36e5c4d?from=github-tech) |
@@ -458,13 +462,15 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Design
 
-<sub>15 open roles</sub>
+<sub>17 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **OPG** | Communications & Graphic Design, Co-op | Pickering, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/fb018e7d-f21e-4516-a3b0-2ee02fdbe5a7?from=github-tech) |
 | **CIRO** | Digital Content & Interactive Reporting, Intern | Toronto, ON | 8 months | Dec 18 | [Apply ↗](https://coawp.com/go/509e7f39-ca30-43a2-8d52-c24c12f1d675?from=github-tech) |
 | **BGIS** | Interior Design, Intern | Markham, ON<br>Toronto, ON | 4 months | Dec 18 | [Apply ↗](https://coawp.com/go/4ad39485-cce5-4c2a-abc1-195b7d92e4af?from=github-tech) |
+| **Activision Blizzard** | Special Effects, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/835b0b37-6db5-4206-b7a2-7a2f4eb3328a?from=github-tech) |
+| ↳ | UI Artist, Intern<br><sub>Requires French</sub> | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/388bcf2d-79d4-489f-b480-0da8a66fd513?from=github-tech) |
 | **Klick Health** | Assistant Medical Content Designer, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/e2aa8d0b-4df1-4854-8133-52401dbf1bdb?from=github-tech) |
 | **Scotiabank** | UX/​Product Design – Canadian Banking, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/ce78b3c6-6a4b-4c10-aaec-978141d90813?from=github-tech) |
 | **Able Innovations** | Marketing, Co-op | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/321d402e-fc2d-4c0c-8166-3d537c1da103?from=github-tech) |
