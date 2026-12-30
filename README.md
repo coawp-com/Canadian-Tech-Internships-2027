@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **395 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **397 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -25,19 +25,19 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 114 | 12 |
+| [Software Engineering](#software-engineering) | 115 | 12 |
 | [Data & Analytics](#data--analytics) | 113 | 19 |
 | [AI & Machine Learning](#ai--machine-learning) | 28 | 1 |
 | [IT & Infrastructure](#it--infrastructure) | 38 | 6 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
-| [Product & Project Management](#product--project-management) | 78 | 9 |
+| [Product & Project Management](#product--project-management) | 79 | 9 |
 | [Design](#design) | 17 | 0 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
 
 ## Software Engineering
 
-<sub>114 open roles</sub>
+<sub>115 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -59,7 +59,8 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Encepta** | Software Developer, Co-op | Burnaby, BC<br><sub>Hybrid</sub> | Winter 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/2e5d2120-98a2-4025-aa60-a84cef4fe464?from=github-tech) |
 | **Jonas Software** | AI Software Engineering, Intern | Markham, ON | Winter 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/d253eeca-b2cb-4e13-b448-c106dc12c33c?from=github-tech) |
 | **OPG** | Computer Science & IT, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/5b8be853-8cde-4861-8941-94a859010314?from=github-tech) |
-| **Activision Blizzard** | Programming and Automation, Intern<br><sub>Requires French</sub> | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/2d389b46-ceee-425f-be1d-945b00a994fa?from=github-tech) |
+| **Activision Blizzard** | Engine Programming, Intern | Montréal, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/914ac586-21d4-44b0-ae53-a9b95a4cacb6?from=github-tech) |
+| ↳ | Programming and Automation, Intern<br><sub>Requires French</sub> | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/2d389b46-ceee-425f-be1d-945b00a994fa?from=github-tech) |
 | ↳ | Software Development, Co-op | Vancouver, BC | Summer 2027<br><sub>7 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/b15a7c80-e153-4f3c-8e2e-654a29917a27?from=github-tech) |
 | ↳ | UI Programming, Intern | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/ee2e13b8-360d-4a0e-9f11-3650072ec062?from=github-tech) |
 | **Canada Life** | DevOps & Technology Scholarship Award, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/b05fc118-a331-4384-b23d-ecbc45180cfc?from=github-tech) |
@@ -379,7 +380,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Product & Project Management
 
-<sub>78 open roles</sub>
+<sub>79 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -397,6 +398,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Trans Mountain** | Pacific Link, Intern | Vancouver, BC | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/484d5c0e-e638-4559-aa47-38309d1abefc?from=github-tech) |
 | **BGIS** | Project Management, Intern | Vancouver, BC<br>Surrey, BC | 4 or 8 months | Dec 21 | [Apply ↗](https://coawp.com/go/06fcedd8-8ef9-41fd-8d30-a1310a369f85?from=github-tech) |
 | **WSP** | Project Management – Track & Civil, Co-op | Thornhill, ON | Summer 2027<br><sub>12 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/3203ff10-a240-4be0-ab96-7cfe921d96d1?from=github-tech) |
+| **Activision Blizzard** | Production, Intern<br><sub>Requires French</sub> | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/9804224a-e317-467f-ad91-6e47166dc6a6?from=github-tech) |
 | **CDPQ** | Business Analyst – Digital Technology, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/1b682aab-d09e-491b-adb2-3d6a349cd151?from=github-tech) |
 | **Pharmascience** | Portfolio Management – Leaders of Tomorrow, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/80fd488f-291c-4ede-aa8e-068af5920dc8?from=github-tech) |
 | **ANDRITZ** | IT Coordination – Business Analysis, Intern | Pointe-Claire, QC | — | Dec 16 | [Apply ↗](https://coawp.com/go/4ac092bc-77ed-4607-b05a-7f61734f5e62?from=github-tech) |
