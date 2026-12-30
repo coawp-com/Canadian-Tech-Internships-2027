@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **393 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **394 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 115 | 8 |
 | [Data & Analytics](#data--analytics) | 112 | 13 |
-| [AI & Machine Learning](#ai--machine-learning) | 27 | 0 |
+| [AI & Machine Learning](#ai--machine-learning) | 28 | 0 |
 | [IT & Infrastructure](#it--infrastructure) | 38 | 3 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
 | [Product & Project Management](#product--project-management) | 77 | 9 |
@@ -279,13 +279,14 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## AI & Machine Learning
 
-<sub>27 open roles</sub>
+<sub>28 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Celestica** | AI Agent Developer and Sales Enablement, Intern | Ontario<br><sub>Remote</sub> | Summer 2027<br><sub>13 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/c60d865d-e87e-461d-8743-1e391aa2897d?from=github-tech) |
 | **PCL Construction** | AI Developer, Student | Edmonton, AB | Summer 2027<br><sub>8 or 12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/1fe28576-335f-46a0-8be6-dbcfc193348f?from=github-tech) |
 | **Alstom** | Data Science & AI – Quality, Intern<br><sub>Requires French</sub> | Saint-Bruno, QC | Winter 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/d0392f2f-c175-415f-87b5-090f1434a8e8?from=github-tech) |
+| **TD SYNNEX** | AI Pioneer Program, Intern | Mississauga, ON | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/4d7d1fa5-1749-43ce-b9c8-fa458b828842?from=github-tech) |
 | **Superhuman** | Machine Learning Research, Intern | Toronto, ON<br>NY<br><sub>Hybrid</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/5c5fa32d-bad7-48b9-bbe8-08611620db2b?from=github-tech) |
 | **Capital One** | Data Scientist, Intern | Toronto, ON | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/0e49612f-fa98-4347-aa6d-7f03c707ee2d?from=github-tech) |
 | **DFX5** | AI Engineer, Intern | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 9 | [Apply ↗](https://coawp.com/go/8863da1f-0bcd-4aea-9752-789e3ad0b84c?from=github-tech) |
