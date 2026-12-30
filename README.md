@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **394 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **393 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [IT & Infrastructure](#it--infrastructure) | 38 | 3 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
 | [Product & Project Management](#product--project-management) | 77 | 9 |
-| [Design](#design) | 17 | 0 |
+| [Design](#design) | 16 | 0 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
 
@@ -461,7 +461,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Design
 
-<sub>17 open roles</sub>
+<sub>16 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -472,7 +472,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | ↳ | UI Artist, Intern<br><sub>Requires French</sub> | Québec, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/388bcf2d-79d4-489f-b480-0da8a66fd513?from=github-tech) |
 | **Klick Health** | Assistant Medical Content Designer, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/e2aa8d0b-4df1-4854-8133-52401dbf1bdb?from=github-tech) |
 | **Scotiabank** | UX/​Product Design – Canadian Banking, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/ce78b3c6-6a4b-4c10-aaec-978141d90813?from=github-tech) |
-| **Able Innovations** | Marketing, Co-op | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/321d402e-fc2d-4c0c-8166-3d537c1da103?from=github-tech) |
 | **Stantec** | ARIDO Interior Designer, Intern | Toronto, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/a7483f60-fdd1-487a-8bf9-b7845ab27f34?from=github-tech) |
 | **Klick Health** | Associate Studio Artist, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/f1b9925e-1b5e-45b2-bee6-246e5256f9d8?from=github-tech) |
 | ↳ | Junior Art Director, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/c15f78d6-9881-4e6f-8d13-1b92de5705c1?from=github-tech) |
