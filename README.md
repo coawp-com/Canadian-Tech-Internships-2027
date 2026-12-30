@@ -2,13 +2,13 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **393 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **392 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 6 of 34 added in the past 7 days</sub>
+<sub>The newest 6 of 33 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 115 | 8 |
+| [Software Engineering](#software-engineering) | 114 | 7 |
 | [Data & Analytics](#data--analytics) | 112 | 13 |
 | [AI & Machine Learning](#ai--machine-learning) | 27 | 0 |
 | [IT & Infrastructure](#it--infrastructure) | 38 | 3 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>115 open roles</sub>
+<sub>114 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -48,7 +48,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | ↳ | Software Developer, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/62952f89-dba9-40bc-b186-b3cdbb1e64e8?from=github-tech) |
 | ↳ | Software Developer, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/c352deb1-149e-4e87-b47f-d1d293313eab?from=github-tech) |
 | ↳ | Software Developer, Co-op | Toronto, ON | Summer 2027<br><sub>12 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/da7afcc2-aa40-4637-be3d-70243c4d013d?from=github-tech) |
-| **Kensington Tours** | QA & Support, Intern | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/2faa82cd-61ca-461d-8335-ea6f561691da?from=github-tech) |
 | **Celestica** | Engineering AI Development, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/e30af841-dff1-42a7-b892-f5e0628c99d0?from=github-tech) |
 | **Protocase /​ 45Drives** | Software Development, Co-op | Sydney, NS | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/342c0da7-b9e8-47af-8a42-73a31142ca72?from=github-tech) |
 | **SOTI** | Software Developer – DevOps, Intern | Mississauga, ON | Summer 2027<br><sub>12 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/3be1287e-812a-49c2-9ba2-0b93b0f77478?from=github-tech) |
