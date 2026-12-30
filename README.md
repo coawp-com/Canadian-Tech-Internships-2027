@@ -2,13 +2,13 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **392 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **393 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 6 of 33 added in the past 7 days</sub>
+<sub>The newest 6 of 34 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [AI & Machine Learning](#ai--machine-learning) | 27 | 0 |
 | [IT & Infrastructure](#it--infrastructure) | 38 | 3 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
-| [Product & Project Management](#product--project-management) | 77 | 9 |
+| [Product & Project Management](#product--project-management) | 78 | 10 |
 | [Design](#design) | 17 | 1 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
@@ -377,11 +377,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Product & Project Management
 
-<sub>77 open roles</sub>
+<sub>78 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Celestica** | Communication Enablement – Business Excellence, Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/58ee4bb2-e951-4d9b-9617-762a169b6682?from=github-tech) |
+| **OMERS** | Analyst – Technology Strategy & Innovation, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/9097d2fa-82c6-4051-96d6-5f09eb408c22?from=github-tech) |
 | **PCL Construction** | Business Systems Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/22f57f99-31bc-419a-9f94-c5781c274f58?from=github-tech) |
 | ↳ | Financial Systems Analyst, Intern | Edmonton, AB | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/a2484218-b97d-48f0-a50d-654be445a3f1?from=github-tech) |
 | **BMO** | Business Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/04b6e1a0-ebc1-40eb-8912-08f601c362ae?from=github-tech) |
