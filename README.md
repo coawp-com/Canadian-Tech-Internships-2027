@@ -2,21 +2,21 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **401 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **402 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 38 added in the past 7 days</sub>
+<sub>The newest 5 of 39 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Sifton Properties** | Real Estate, Intern | London, ON | — | Dec 31 | [Apply ↗](https://coawp.com/go/c9211ed6-e91e-4c6f-a95d-8e26a60dccb1?from=github-tech) |
 | **Celestica** | Human Resources Information Systems (HRIS), Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/5748c14c-5cef-4bba-9bb0-539741850943?from=github-tech) |
 | ↳ | Program Management, Intern | Newmarket, ON | Summer 2027<br><sub>16 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/fdecf39b-35f3-4253-b068-5c9b91e73a4e?from=github-tech) |
 | **Shinhan Bank Canada** | IT Security & Operations, Intern | Toronto, ON | — | Dec 30 | [Apply ↗](https://coawp.com/go/dc00ab20-53d1-4f93-8ae0-379d7d6648a4?from=github-tech) |
 | **Able Innovations** | Marketing, Co-op | Toronto, ON | Winter 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/a0a7fdf5-8779-4531-ac4f-20aad1d157dd?from=github-tech) |
-| **BMO** | Business Analyst – Data and Change Management, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/bf3c2ca2-7e31-484a-9685-92b3bf7d33a8?from=github-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 113 | 6 |
-| [Data & Analytics](#data--analytics) | 114 | 15 |
+| [Data & Analytics](#data--analytics) | 115 | 16 |
 | [AI & Machine Learning](#ai--machine-learning) | 28 | 0 |
 | [IT & Infrastructure](#it--infrastructure) | 41 | 4 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
@@ -159,10 +159,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>114 open roles</sub>
+<sub>115 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Sifton Properties** | Real Estate, Intern | London, ON | — | Dec 31 | [Apply ↗](https://coawp.com/go/c9211ed6-e91e-4c6f-a95d-8e26a60dccb1?from=github-tech) |
 | **Celestica** | Human Resources Information Systems (HRIS), Intern | Toronto, ON | Summer 2027<br><sub>16 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/5748c14c-5cef-4bba-9bb0-539741850943?from=github-tech) |
 | **BMO** | Business Analyst – Data and Change Management, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/bf3c2ca2-7e31-484a-9685-92b3bf7d33a8?from=github-tech) |
 | **Turner & Townsend** | Digital, Co-op | Toronto, ON<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/f7046b67-906d-4b2a-a8d5-20160fff1e1c?from=github-tech) |
