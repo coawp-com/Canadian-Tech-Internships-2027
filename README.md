@@ -268,7 +268,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Sony Interactive Entertainment** | Global Channel Sales, Intern | Waterloo, ON | — | Nov 2 | [Apply ↗](https://coawp.com/go/8d86abfa-8e29-4cfa-8060-2fa41fd688a4?from=github-tech) |
 | **RBC** | National Office – Technical Operations, Intern | Toronto, ON<br>Montréal, QC<br><sub>+2 more</sub> | Summer 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/efc0799a-a07b-41b3-83c2-7a0eed459ba3?from=github-tech) |
 | **AtkinsRéalis** | Business Intelligence – Digital, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Oct 25 | [Apply ↗](https://coawp.com/go/2b53549a-1e40-43b7-a127-0dbdac78b08c?from=github-tech) |
-| **Alliance** | Data Analytics and Insights, Intern | Mississauga, ON | Fall 2027<br><sub>12 months</sub> | Oct 12 | [Apply ↗](https://coawp.com/go/ea10f0ae-3abb-4861-a876-78124bdfe11d?from=github-tech) |
+| **Nissan** | Data Analytics and Insights, Intern | Mississauga, ON | Fall 2027<br><sub>12 months</sub> | Oct 12 | [Apply ↗](https://coawp.com/go/ea10f0ae-3abb-4861-a876-78124bdfe11d?from=github-tech) |
 | **CAE** | Data Specialist, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Oct 5 | [Apply ↗](https://coawp.com/go/707109bd-9811-4fc7-9ec0-0e4447bee79d?from=github-tech) |
 | **Waabi** | Safety Methodologies, Co-op | Toronto, ON<br>Canada<br><sub>Hybrid</sub> | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/9c23991e-e158-4930-951f-6a4d3f519922?from=github-tech) |
 | **Elk Valley Resources** | Geographic Information Systems (GIS), Co-op | Calgary, AB | Summer 2027<br><sub>8 or 12 months</sub> | Aug 26 | [Apply ↗](https://coawp.com/go/05756124-a966-4a47-a41a-d3544d3de4dc?from=github-tech) |
