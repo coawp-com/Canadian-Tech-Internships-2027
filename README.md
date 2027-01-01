@@ -2,13 +2,13 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **402 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **402 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 39 added in the past 7 days</sub>
+<sub>The newest 5 of 38 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [AI & Machine Learning](#ai--machine-learning) | 28 | 0 |
 | [IT & Infrastructure](#it--infrastructure) | 41 | 4 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
-| [Product & Project Management](#product--project-management) | 81 | 12 |
+| [Product & Project Management](#product--project-management) | 81 | 11 |
 | [Design](#design) | 17 | 1 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [tech in the US](https://github.com/coawp-com/US-Tech-Internships-2027).
