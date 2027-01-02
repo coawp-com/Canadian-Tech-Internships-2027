@@ -2,7 +2,7 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **401 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **399 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -26,9 +26,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 112 | 6 |
-| [Data & Analytics](#data--analytics) | 115 | 16 |
+| [Data & Analytics](#data--analytics) | 114 | 16 |
 | [AI & Machine Learning](#ai--machine-learning) | 28 | 0 |
-| [IT & Infrastructure](#it--infrastructure) | 41 | 4 |
+| [IT & Infrastructure](#it--infrastructure) | 40 | 4 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
 | [Product & Project Management](#product--project-management) | 81 | 11 |
 | [Design](#design) | 17 | 1 |
@@ -158,7 +158,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>115 open roles</sub>
+<sub>114 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -247,7 +247,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Klick Health** | Associate Data Solutions Consultant, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/17cdd31b-2698-4067-b4c1-b9b3834dce54?from=github-tech) |
 | **Cushman & Wakefield** | Research, Intern | Toronto, ON | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/576aa9a9-01cc-4946-a28f-fbe5fd4c1c62?from=github-tech) |
 | **BMW Group** | Programs & Market Insight, Intern | Richmond Hill, ON | — | Nov 30 | [Apply ↗](https://coawp.com/go/97028391-a58b-4fef-893b-4636d1bccdd3?from=github-tech) |
-| **Bruce Power** | Data Analytics Development, Intern | Canada | — | Nov 30 | [Apply ↗](https://coawp.com/go/4a5fc375-455c-41ee-a0f0-641d033d8151?from=github-tech) |
 | **Medtronic** | Customer Analytics & Digital Demand Generation, Intern | Brampton, ON | — | Nov 30 | [Apply ↗](https://coawp.com/go/f61c5c4a-d0ea-4a75-bcc9-c27fde678385?from=github-tech) |
 | **Norfolk County** | GIS, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/7237504d-b4e6-4bd3-a438-c4334a753ed2?from=github-tech) |
 | **Canadian Natural Resources** | Data Analytics, Intern | Calgary, AB | 12 months | Nov 30 | [Apply ↗](https://coawp.com/go/bccecf53-4567-4931-8ef1-fd6dd96b8b9a?from=github-tech) |
@@ -316,7 +315,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## IT & Infrastructure
 
-<sub>41 open roles</sub>
+<sub>40 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -344,7 +343,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | **Kawartha Dairy** | IT, Intern | Bobcaygeon, ON | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/8a5ac418-ed2f-4320-8786-a1ddb7f53d42?from=github-tech) |
 | **Scotiabank** | Trade Floor Technology Consultant, Co-op | Toronto, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/c0199bed-41ca-48eb-a4a1-d60fc0bb8925?from=github-tech) |
 | **Ontario Energy Board** | Information Technology, Co-op | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a1de170f-0948-4721-85cb-08dac11f6696?from=github-tech) |
-| **Bruce Power** | Information Technology Development, Intern | Canada | Summer 2027<br><sub>4, 8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/86f25ee8-2554-4130-a07b-d322be7a9f98?from=github-tech) |
 | **Norfolk County** | Information Technology, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/0943c393-35a9-4a73-a3e0-f3d7cba4b651?from=github-tech) |
 | **Elk Valley Resources** | Operational Technology, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/24d0f435-a6df-4260-a0a7-50d7933a1617?from=github-tech) |
 | ↳ | Desktop Support, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/fcb40eec-1162-4fa7-a7cf-0978b01dbde2?from=github-tech) |
