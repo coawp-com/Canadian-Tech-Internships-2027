@@ -2,13 +2,13 @@
 
 # Canadian Tech Internships 2027
 
-Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **399 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Winter 2027 tech internships and co-ops in Canada, in software engineering, data science, machine learning and AI, IT and security, and product and design. **401 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: Toronto, Montréal, Calgary, Vancouver and Mississauga. Terms: Winter and Summer 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 38 added in the past 7 days</sub>
+<sub>The newest 5 of 40 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 112 | 6 |
-| [Data & Analytics](#data--analytics) | 114 | 16 |
+| [Software Engineering](#software-engineering) | 113 | 7 |
+| [Data & Analytics](#data--analytics) | 115 | 17 |
 | [AI & Machine Learning](#ai--machine-learning) | 28 | 0 |
 | [IT & Infrastructure](#it--infrastructure) | 40 | 4 |
 | [Cybersecurity](#cybersecurity) | 7 | 0 |
@@ -37,10 +37,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Software Engineering
 
-<sub>112 open roles</sub>
+<sub>113 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **OMERS** | Software Engineer, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/221fe020-6628-4ca3-9df7-1920ac2ba4b1?from=github-tech) |
 | **PCL Construction** | Software Developer, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/2ce47969-c6da-4d40-8af2-18ac2abe3ab8?from=github-tech) |
 | **BMO** | Junior Mainframe Developer, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f08eb90e-766c-4b6d-a277-2b8e5567b17a?from=github-tech) |
 | ↳ | Junior Software Developer, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/36cfef88-c7f5-49e6-8cc5-55fc6035222a?from=github-tech) |
@@ -158,7 +159,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 
 ## Data & Analytics
 
-<sub>114 open roles</sub>
+<sub>115 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -171,6 +172,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/Canadian-Engin
 | ↳ | Market Risk Analyst, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/99e5ccfb-f888-48c6-b5d0-b7a6680e0864?from=github-tech) |
 | **CN** | Architecture, RAM and Safety, Intern | Montréal, QC | — | Dec 28 | [Apply ↗](https://coawp.com/go/edeeeedc-4f09-46ae-9bce-1033c1cfd59b?from=github-tech) |
 | ↳ | Service Design, Intern | Edmonton, AB | — | Dec 28 | [Apply ↗](https://coawp.com/go/fc52e9e5-5a29-43ad-b1e3-2c46f6bbd66c?from=github-tech) |
+| **OMERS** | Data Engineering – Analytics & AI, Intern | Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/e15ee409-a2e0-4369-82c3-ff54dd962da3?from=github-tech) |
 | **PCL Construction** | Data Science, Intern | Edmonton, AB | Summer 2027<br><sub>4 or 12 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/56297722-8c8a-44c4-9274-f9b7f81d3c76?from=github-tech) |
 | ↳ | Sustainability, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/83f64734-ff91-449b-9da2-376db5f1184c?from=github-tech) |
 | **BMO** | Agile Center of Excellence, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/9e71c494-d9f8-4bb5-a1b7-2c7f0f0d9e0d?from=github-tech) |
